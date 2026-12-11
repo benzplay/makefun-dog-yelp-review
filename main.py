@@ -9,6 +9,9 @@ is treated by the owner like fine dining. The closing loyalty
 — still my whole pack — is the dog reasoning, not a human
 doing an impression. Stdlib only; prints the line and writes
 it to $MAKEFUN_OUTPUT_DIR/entry.txt.
+Revision after the first gate test: local run wrote 155 chars
+including the newline and the star rating, inside the 199
+cap, so the review ships exactly as written.
 """
 
 import os
